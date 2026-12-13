@@ -110,19 +110,19 @@ export const members: Member = [
     ]
   },
   {
-    avatar: 'https://avatars.hdu-cs.wiki/46135621',
-    name: '46135621',
-    title: 'Contributor',
-    links: [
-      { icon: 'github', link: 'https://github.com/46135621' },
-    ]
-  },
-  {
     avatar: 'https://avatars.hdu-cs.wiki/creamm-kk',
     name: 'creamm-kk',
     title: 'Contributor',
     links: [
       { icon: 'github', link: 'https://github.com/creamm-kk' },
+    ]
+  },
+  {
+    avatar: 'https://avatars.hdu-cs.wiki/46135621',
+    name: '46135621',
+    title: 'Contributor',
+    links: [
+      { icon: 'github', link: 'https://github.com/46135621' },
     ]
   },
   {
@@ -150,19 +150,19 @@ export const members: Member = [
     ]
   },
   {
-    avatar: 'https://avatars.hdu-cs.wiki/ek1ng',
-    name: 'ek1ng',
-    title: 'Contributor',
-    links: [
-      { icon: 'github', link: 'https://github.com/ek1ng' },
-    ]
-  },
-  {
     avatar: 'https://avatars.hdu-cs.wiki/Duke486',
     name: 'Duke486',
     title: 'Contributor',
     links: [
       { icon: 'github', link: 'https://github.com/Duke486' },
+    ]
+  },
+  {
+    avatar: 'https://avatars.hdu-cs.wiki/ek1ng',
+    name: 'ek1ng',
+    title: 'Contributor',
+    links: [
+      { icon: 'github', link: 'https://github.com/ek1ng' },
     ]
   },
   {
